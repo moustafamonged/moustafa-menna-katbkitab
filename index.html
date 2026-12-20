@@ -110,7 +110,7 @@
         }
 
         /* ========================================================
-           3D MATTE BURGUNDY ARABIC ENVELOPE INTRO ANIMATION
+           3D NAVY BLUE ARABIC ENVELOPE INTRO ANIMATION
            ======================================================== */
         #cover-gate {
             transition: opacity 0.9s ease, visibility 0.9s ease;
@@ -356,7 +356,7 @@
 </head>
 <body class="bg-arabesque min-h-screen relative selection:bg-gold/30 selection:text-ivory">
 
-    <!-- Optional Local MP3 File: place 'talla-arous.mp3' beside this HTML file -->
+    <!-- Local MP3 File: place 'talla-arous.mp3' beside this HTML file -->
     <audio id="bg-music" loop preload="auto">
         <source src="talla-arous.mp3" type="audio/mpeg">
     </audio>
@@ -1184,42 +1184,12 @@
             }, 3000);
         }
 
-        // Audio Engine: local 'talla-arous.mp3' with graceful Web Audio API fallback
+        // Audio Engine: strictly plays local 'talla-arous.mp3' without any synth fallback
         const audioEl = document.getElementById("bg-music");
         const iconPlay = document.getElementById("icon-play");
         const iconPause = document.getElementById("icon-pause");
         const eqBars = document.getElementById("eq-bars");
-        let isPlaying = false, usingSynth = false, audioCtx = null, synthTimer = null;
-
-        function startSynth() {
-            try {
-                const AC = window.AudioContext || window.webkitAudioContext;
-                if (!AC) return;
-                if (!audioCtx) audioCtx = new AC();
-                if (audioCtx.state === "suspended") audioCtx.resume();
-                const notes = [293.66, 369.99, 440, 587.33, 554.37, 440, 369.99, 329.63, 293.66, 369.99, 440, 493.88, 440, 369.99, 329.63, 293.66];
-                let i = 0;
-                const tick = () => {
-                    if (!isPlaying || !usingSynth || !audioCtx) return;
-                    const now = audioCtx.currentTime;
-                    const osc = audioCtx.createOscillator();
-                    const gain = audioCtx.createGain();
-                    osc.type = "sine";
-                    osc.frequency.setValueAtTime(notes[i++ % notes.length], now);
-                    gain.gain.setValueAtTime(0.0001, now);
-                    gain.gain.exponentialRampToValueAtTime(0.05, now + 0.08);
-                    gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.4);
-                    osc.connect(gain); gain.connect(audioCtx.destination);
-                    osc.start(now); osc.stop(now + 1.45);
-                };
-                tick();
-                synthTimer = setInterval(tick, 950);
-            } catch (_) {}
-        }
-
-        function stopSynth() {
-            if (synthTimer) { clearInterval(synthTimer); synthTimer = null; }
-        }
+        let isPlaying = false;
 
         function setAudioUI(playing) {
             isPlaying = playing;
@@ -1228,17 +1198,22 @@
             eqBars.classList.toggle("playing", playing);
         }
 
+        audioEl.addEventListener("play", () => setAudioUI(true));
+        audioEl.addEventListener("pause", () => setAudioUI(false));
+
         async function playAudio() {
             try {
                 await audioEl.play();
-                usingSynth = false; stopSynth(); setAudioUI(true);
+                setAudioUI(true);
             } catch (_) {
-                usingSynth = true; setAudioUI(true); startSynth();
+                // Browser blocked autoplay until first user gesture; keep UI paused
+                setAudioUI(false);
             }
         }
 
         function pauseAudio() {
-            audioEl.pause(); stopSynth(); setAudioUI(false);
+            audioEl.pause();
+            setAudioUI(false);
         }
 
         function spawnSparkles() {
@@ -1261,13 +1236,15 @@
         applyLanguage("ar");
         initFirebase();
 
-        // Attempt autoplay immediately when the link opens, and fallback to first interaction if blocked by browser
+        // Attempt autoplay immediately when the link opens; if blocked by browser, start on first tap
         playAudio();
         const unlockAudioOnce = () => {
             if (!isPlaying) playAudio();
-            document.removeEventListener("pointerdown", unlockAudioOnce);
-            document.removeEventListener("touchstart", unlockAudioOnce);
-            document.removeEventListener("click", unlockAudioOnce);
+            if (isPlaying) {
+                document.removeEventListener("pointerdown", unlockAudioOnce);
+                document.removeEventListener("touchstart", unlockAudioOnce);
+                document.removeEventListener("click", unlockAudioOnce);
+            }
         };
         document.addEventListener("pointerdown", unlockAudioOnce, { passive: true });
         document.addEventListener("touchstart", unlockAudioOnce, { passive: true });
@@ -1302,7 +1279,8 @@
         openHintBtn.addEventListener("click", openEnvelope);
 
         // Audio pill toggle
-        document.getElementById("audio-toggle").addEventListener("click", () => {
+        document.getElementById("audio-toggle").addEventListener("click", (e) => {
+            e.stopPropagation();
             isPlaying ? pauseAudio() : playAudio();
         });
 
