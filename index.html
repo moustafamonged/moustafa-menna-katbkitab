@@ -10,25 +10,25 @@
     <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Playfair+Display:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Tailwind Config for Luxurious Navy Blue (Light to Dark) & Champagne Gold Palette -->
+    <!-- Tailwind Config for Custom Burgundy, Taupe & Cream Palette -->
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     colors: {
-                        ivory: '#F4EFE6',
-                        cream: '#E8E3D9',
-                        sand: '#D6C2A8',
-                        taupe: '#BFAEA0',
-                        gold: '#C5A059',
-                        'gold-light': '#DEC38C',
-                        'gold-dark': '#9E7D41',
-                        royal: '#1A2B45',
-                        'royal-deep': '#0B1320',
-                        'royal-mid': '#2A4268',
-                        'royal-card': '#111D30',
-                        espresso: '#0B1320',
-                        muted: '#B8C3D4'
+                        ivory: '#531B24',
+                        cream: '#6A2931',
+                        sand: '#E7D8C3',
+                        taupe: '#C6B7A2',
+                        gold: '#6A2931',
+                        'gold-light': '#531B24',
+                        'gold-dark': '#3D1219',
+                        royal: '#E7D8C3',
+                        'royal-deep': '#F3ECE2',
+                        'royal-mid': '#6A2931',
+                        'royal-card': '#F3ECE2',
+                        espresso: '#F3ECE2',
+                        muted: '#7B5F58'
                     },
                     fontFamily: {
                         arDisplay: ['Amiri', 'serif'],
@@ -49,34 +49,34 @@
             scroll-behavior: smooth;
         }
         body {
-            background-color: #132238;
-            color: #F4EFE6;
+            background-color: #F3ECE2;
+            color: #531B24;
             overflow-x: hidden;
             -webkit-tap-highlight-color: transparent;
             transition: font-family 0.2s ease;
         }
         html[lang="ar"] body { font-family: 'Tajawal', sans-serif; }
-        html[lang="en"] body { font-family: 'Plus Jakarta Sans', 'sans-serif'; }
+        html[lang="en"] body { font-family: 'Plus Jakarta Sans', sans-serif; }
 
         html[lang="ar"] .font-display { font-family: 'Amiri', serif; }
         html[lang="en"] .font-display { font-family: 'Playfair Display', serif; }
 
-        /* Layered Navy Gradient (Lighter Navy to Deep Navy) & Islamic Geometric Arabesque Pattern */
+        /* Layered Palette Gradient (#F3ECE2 -> #E7D8C3 -> #C6B7A2) & Islamic Arabesque Pattern (#6A2931) */
         .bg-arabesque {
-            background-color: #132238;
+            background-color: #F3ECE2;
             background-image:
-                radial-gradient(circle at 50% 15%, rgba(62, 95, 145, 0.72) 0%, rgba(29, 49, 82, 0.88) 52%, rgba(16, 28, 48, 0.96) 100%),
-                url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C5A059' stroke-width='0.7' stroke-opacity='0.15'%3E%3Cpolygon points='60,8 73,47 112,60 73,73 60,112 47,73 8,60 47,47'/%3E%3Crect x='30' y='30' width='60' height='60' transform='rotate(45 60 60)'/%3E%3Crect x='30' y='30' width='60' height='60'/%3E%3Ccircle cx='60' cy='60' r='16'/%3E%3Ccircle cx='60' cy='60' r='6' fill='%23C5A059' fill-opacity='0.06'/%3E%3Cpath d='M0,60 L8,60 M112,60 L120,60 M60,0 L60,8 M60,112 L60,120'/%3E%3Cpath d='M0,0 L18,18 M120,0 L102,18 M0,120 L18,102 M120,120 L102,102' stroke-opacity='0.1'/%3E%3C/g%3E%3C/svg%3E");
+                radial-gradient(circle at 50% 10%, rgba(243, 236, 226, 0.94) 0%, rgba(231, 216, 195, 0.90) 56%, rgba(198, 183, 162, 0.92) 100%),
+                url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%236A2931' stroke-width='0.75' stroke-opacity='0.18'%3E%3Cpolygon points='60,8 73,47 112,60 73,73 60,112 47,73 8,60 47,47'/%3E%3Crect x='30' y='30' width='60' height='60' transform='rotate(45 60 60)'/%3E%3Crect x='30' y='30' width='60' height='60'/%3E%3Ccircle cx='60' cy='60' r='16'/%3E%3Ccircle cx='60' cy='60' r='6' fill='%236A2931' fill-opacity='0.05'/%3E%3Cpath d='M0,60 L8,60 M112,60 L120,60 M60,0 L60,8 M60,112 L60,120'/%3E%3Cpath d='M0,0 L18,18 M120,0 L102,18 M0,120 L18,102 M120,120 L102,102' stroke-opacity='0.12'/%3E%3C/g%3E%3C/svg%3E");
             background-size: cover, 120px 120px;
         }
 
-        /* Luxury Navy Card */
+        /* Luxury Cream Card */
         .luxury-card {
-            background: rgba(17, 29, 48, 0.88);
+            background: rgba(243, 236, 226, 0.90);
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
-            border: 1px solid rgba(197, 160, 89, 0.32);
-            box-shadow: 0 22px 50px -20px rgba(0, 0, 0, 0.68), inset 0 1px 0 rgba(222, 195, 140, 0.14);
+            border: 1px solid rgba(198, 183, 162, 0.85);
+            box-shadow: 0 20px 44px -18px rgba(83, 27, 36, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.8);
         }
 
         /* Mihrab Arch Top Silhouette */
@@ -99,18 +99,18 @@
         .corner-frame::before {
             top: 12px;
             right: 12px;
-            border-top: 1.5px solid rgba(197, 160, 89, 0.58);
-            border-right: 1.5px solid rgba(197, 160, 89, 0.58);
+            border-top: 1.5px solid rgba(106, 41, 49, 0.45);
+            border-right: 1.5px solid rgba(106, 41, 49, 0.45);
         }
         .corner-frame::after {
             bottom: 12px;
             left: 12px;
-            border-bottom: 1.5px solid rgba(197, 160, 89, 0.58);
-            border-left: 1.5px solid rgba(197, 160, 89, 0.58);
+            border-bottom: 1.5px solid rgba(106, 41, 49, 0.45);
+            border-left: 1.5px solid rgba(106, 41, 49, 0.45);
         }
 
         /* ========================================================
-           3D NAVY BLUE ARABIC ENVELOPE INTRO ANIMATION
+           3D BURGUNDY & WARM BEIGE ARABIC ENVELOPE INTRO
            ======================================================== */
         #cover-gate {
             transition: opacity 0.9s ease, visibility 0.9s ease;
@@ -140,24 +140,24 @@
         .env-back {
             position: absolute;
             inset: 0;
-            background: linear-gradient(145deg, #1E3252 0%, #0B1320 100%);
+            background: linear-gradient(145deg, #6A2931 0%, #531B24 100%);
             border-radius: 14px;
-            border: 1.5px solid rgba(197, 160, 89, 0.58);
-            box-shadow: 0 28px 60px -18px rgba(0, 0, 0, 0.72);
+            border: 1.5px solid #C6B7A2;
+            box-shadow: 0 26px 52px -18px rgba(83, 27, 36, 0.38);
             overflow: hidden;
         }
 
-        /* Inner Sliding Warm Cream & Champagne Gold Card */
+        /* Inner Sliding Ivory Card */
         .env-card {
             position: absolute;
             left: 6%;
             right: 6%;
             bottom: 6%;
             height: 86%;
-            background: linear-gradient(180deg, #FBF6F0 0%, #EFE5D8 100%);
+            background: linear-gradient(180deg, #F3ECE2 0%, #E7D8C3 100%);
             border-radius: 10px;
-            border: 1.5px solid #C5A059;
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.30);
+            border: 1.5px solid #6A2931;
+            box-shadow: 0 8px 24px rgba(83, 27, 36, 0.2);
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -169,7 +169,7 @@
         }
         .envelope.opening .env-card {
             transform: translateY(-62%);
-            box-shadow: 0 18px 36px rgba(0, 0, 0, 0.38);
+            box-shadow: 0 18px 36px rgba(83, 27, 36, 0.25);
         }
 
         /* Left & Right & Bottom Envelope Flaps (Pocket Front) */
@@ -185,7 +185,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(135deg, #243A5E 0%, #111D30 100%);
+            background: linear-gradient(135deg, #E7D8C3 0%, #C6B7A2 100%);
             clip-path: polygon(0 0, 52% 54%, 0 100%);
             border-radius: 14px;
         }
@@ -193,7 +193,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: linear-gradient(225deg, #243A5E 0%, #111D30 100%);
+            background: linear-gradient(225deg, #E7D8C3 0%, #C6B7A2 100%);
             clip-path: polygon(100% 0, 48% 54%, 100% 100%);
             border-radius: 14px;
         }
@@ -201,18 +201,18 @@
             position: absolute;
             inset: 0;
             z-index: 4;
-            background: linear-gradient(0deg, #0E192B 0%, #1F3354 100%);
+            background: linear-gradient(0deg, #C6B7A2 0%, #E7D8C3 100%);
             clip-path: polygon(0 100%, 50% 48%, 100% 100%);
             border-radius: 14px;
             pointer-events: none;
-            box-shadow: inset 0 -1px 0 rgba(197, 160, 89, 0.45);
+            box-shadow: inset 0 -1px 0 rgba(106, 41, 49, 0.35);
         }
 
-        /* Gold Geometric Trim inside pocket */
+        /* Trim inside pocket */
         .env-trim {
             position: absolute;
             inset: 8px;
-            border: 1px solid rgba(197, 160, 89, 0.42);
+            border: 1px solid rgba(106, 41, 49, 0.28);
             border-radius: 9px;
             z-index: 5;
             pointer-events: none;
@@ -234,18 +234,18 @@
         .env-flap-shape {
             width: 100%;
             height: 100%;
-            background: linear-gradient(180deg, #2E4770 0%, #182A46 100%);
+            background: linear-gradient(180deg, #F3ECE2 0%, #E7D8C3 100%);
             clip-path: polygon(0 0, 100% 0, 50% 100%);
             border-top-left-radius: 14px;
             border-top-right-radius: 14px;
-            filter: drop-shadow(0 6px 12px rgba(0, 0, 0, 0.4));
+            filter: drop-shadow(0 6px 10px rgba(83, 27, 36, 0.2));
         }
         .envelope.opening .env-flap {
             transform: rotateX(180deg);
             z-index: 1;
         }
 
-        /* Embossed Antique Champagne Gold Wax Seal */
+        /* Embossed Deep Burgundy Wax Seal */
         .wax-seal {
             position: absolute;
             top: 52%;
@@ -255,11 +255,11 @@
             height: 68px;
             border-radius: 9999px;
             z-index: 10;
-            background: radial-gradient(circle at 32% 30%, #DEC38C 0%, #C5A059 56%, #9E7D41 100%);
+            background: radial-gradient(circle at 32% 30%, #7C343D 0%, #6A2931 54%, #531B24 100%);
             box-shadow:
-                0 6px 20px rgba(0, 0, 0, 0.50),
-                inset 0 2px 4px rgba(244, 236, 226, 0.55),
-                inset 0 -3px 6px rgba(68, 50, 20, 0.45);
+                0 8px 22px rgba(83, 27, 36, 0.42),
+                inset 0 2px 4px rgba(243, 236, 226, 0.35),
+                inset 0 -3px 6px rgba(45, 12, 18, 0.55);
             display: flex;
             align-items: center;
             justify-content: center;
@@ -271,7 +271,7 @@
             position: absolute;
             inset: 5px;
             border-radius: 9999px;
-            border: 1px dashed rgba(36, 13, 17, 0.45);
+            border: 1px dashed rgba(231, 216, 195, 0.55);
         }
         .envelope.opening .wax-seal {
             animation: none;
@@ -280,17 +280,17 @@
         }
 
         @keyframes sealPulse {
-            0%, 100% { box-shadow: 0 6px 20px rgba(0, 0, 0, 0.50), inset 0 2px 4px rgba(244, 236, 226, 0.55); }
-            50% { box-shadow: 0 10px 28px rgba(197, 160, 89, 0.45), inset 0 2px 4px rgba(244, 236, 226, 0.7); }
+            0%, 100% { box-shadow: 0 8px 20px rgba(83, 27, 36, 0.35), inset 0 2px 4px rgba(243, 236, 226, 0.35); }
+            50% { box-shadow: 0 12px 28px rgba(106, 41, 49, 0.55), inset 0 2px 4px rgba(243, 236, 226, 0.5); }
         }
 
-        /* Floating Champagne Gold Sparkles */
+        /* Floating Burgundy & Cream Sparkles */
         .sparkle {
             position: absolute;
             width: 6px;
             height: 6px;
             border-radius: 9999px;
-            background: radial-gradient(circle, #DEC38C 0%, #C5A059 70%, transparent 100%);
+            background: radial-gradient(circle, #6A2931 0%, #C6B7A2 70%, transparent 100%);
             pointer-events: none;
             opacity: 0;
             animation: floatSparkle 1.8s ease-out forwards;
@@ -327,7 +327,7 @@
         .eq-bar {
             width: 3px;
             border-radius: 9999px;
-            background-color: #DEC38C;
+            background-color: #6A2931;
             height: 5px;
         }
         .playing .eq-bar:nth-child(1) { animation: eq 0.9s infinite ease-in-out 0.1s; }
@@ -341,10 +341,10 @@
 
         /* RSVP Button Active Highlight */
         .rsvp-btn-active {
-            background: linear-gradient(135deg, #DEC38C 0%, #C5A059 60%, #9E7D41 100%) !important;
-            color: #1D0A0E !important;
-            border-color: #DEC38C !important;
-            box-shadow: 0 10px 24px -10px rgba(197, 160, 89, 0.55);
+            background: linear-gradient(135deg, #6A2931 0%, #531B24 100%) !important;
+            color: #F3ECE2 !important;
+            border-color: #531B24 !important;
+            box-shadow: 0 10px 24px -10px rgba(83, 27, 36, 0.45);
             font-weight: 700 !important;
         }
 
@@ -362,10 +362,10 @@
     </audio>
 
     <!-- ========================================================
-         1. LANGUAGE SWITCHER (AR / EN)
+         1. FIXED BILINGUAL LANGUAGE SWITCHER (AR / EN)
          ======================================================== -->
-    <div id="lang-switcher-wrap" class="fixed top-4 right-4 z-50">
-        <div class="inline-flex items-center gap-1 bg-royal-deep/90 backdrop-blur-md border border-gold/45 rounded-full p-1 shadow-lg">
+    <div id="lang-switcher-wrap" class="fixed top-4 right-4 z-50 transition-all">
+        <div class="inline-flex items-center gap-1 bg-royal-deep/90 backdrop-blur-md border border-taupe rounded-full p-1 shadow-md">
             <button type="button" id="btn-ar" data-lang="ar"
                     class="px-3.5 py-1.5 rounded-full text-xs font-medium transition-all cursor-pointer bg-gold text-espresso">
                 عربي
@@ -378,10 +378,10 @@
     </div>
 
     <!-- ========================================================
-         2. ANIMATED NAVY BLUE ARABIC ENVELOPE INTRO
+         2. ANIMATED PALETTE ARABIC ENVELOPE INTRO
          ======================================================== -->
     <div id="cover-gate" class="fixed inset-0 z-40 flex flex-col items-center justify-center p-5 bg-arabesque overflow-hidden">
-        <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(circle at 50% 42%, rgba(62, 95, 145, 0.45) 0%, rgba(27, 46, 76, 0.68) 52%, rgba(14, 24, 42, 0.92) 100%);"></div>
+        <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(circle at 50% 42%, rgba(243, 236, 226, 0.65) 0%, rgba(231, 216, 195, 0.72) 56%, rgba(198, 183, 162, 0.86) 100%);"></div>
 
         <!-- Subtle Islamic Geometric Border & Corner Filigree (no corner stars) -->
         <div class="absolute inset-4 sm:inset-7 rounded-[28px] border border-gold/25 pointer-events-none"></div>
@@ -427,11 +427,11 @@
                 <!-- Inner Sliding Card -->
                 <div class="env-card">
                     <span class="text-[11px] text-royal-mid tracking-widest font-semibold mb-1" data-i18n="eventTitle">عقد قران</span>
-                    <p class="font-display text-2xl sm:text-3xl font-bold text-espresso leading-tight" data-i18n="shortNames">
+                    <p class="font-display text-2xl sm:text-3xl font-bold text-ivory leading-tight" data-i18n="shortNames">
                         مصطفى &amp; منة الله
                     </p>
                     <span class="block h-px w-12 bg-gold my-2"></span>
-                    <p class="text-xs text-royal/80 font-medium" data-i18n="coverDate">25 ديسمبر 2026</p>
+                    <p class="text-xs text-muted font-medium" data-i18n="coverDate">25 ديسمبر 2026</p>
                 </div>
 
                 <!-- Envelope Front Flaps & Gold Trim -->
@@ -510,8 +510,8 @@
             <!-- Groom Full Name -->
             <div class="mb-4">
                 <span class="block text-[11px] text-gold-light tracking-wider mb-1" data-i18n="groomLabel">العريس</span>
-                <h1 class="font-display text-3xl sm:text-[34px] font-bold text-ivory leading-snug" data-i18n="groomName">
-                    مصطفى أحمد عبدالحميد منجد
+                <h1 class="font-display text-2xl sm:text-[31px] font-bold text-ivory leading-snug" data-i18n="groomName">
+                    البشمهندس مصطفى أحمد عبدالحميد منجد
                 </h1>
             </div>
 
@@ -527,8 +527,8 @@
             <!-- Bride Full Name -->
             <div class="mb-6">
                 <span class="block text-[11px] text-gold-light tracking-wider mb-1" data-i18n="brideLabel">العروسة</span>
-                <h2 class="font-display text-3xl sm:text-[34px] font-bold text-ivory leading-snug" data-i18n="brideName">
-                    منة الله حسام نور الدين عبدالجواد
+                <h2 class="font-display text-2xl sm:text-[31px] font-bold text-ivory leading-snug" data-i18n="brideName">
+                    البشمهندسة منة الله حسام نور الدين عبدالجواد
                 </h2>
             </div>
 
@@ -726,30 +726,52 @@
 
         <!-- SUGGESTED DRESS CODE / COLOR PALETTE -->
         <section class="luxury-card rounded-3xl p-6 text-center reveal">
-            <p class="text-xs tracking-[0.2em] text-gold-light mb-1" data-i18n="paletteLabel">أجواء الألوان</p>
-            <h3 class="font-display text-2xl font-bold text-ivory mb-2" data-i18n="paletteTitle">
-                الألوان المقترحة للمناسبة
+            <p class="text-xs tracking-[0.2em] text-gold-light mb-1" data-i18n="timelineLabel">فقرات الحفل</p>
+            <h3 class="font-display text-2xl font-bold text-ivory mb-5" data-i18n="timelineTitle">
+                برنامج اليوم
             </h3>
-            <p class="text-xs text-muted mb-5" data-i18n="paletteDesc">
-                درجات هادئة وراقية تناسب أجواء عقد القران — يُرجى تجنّب اللون الأبيض لأنه مخصص للعروسة
-            </p>
 
-            <div class="flex items-center justify-center gap-4 sm:gap-5">
-                <div class="flex flex-col items-center gap-1.5">
-                    <span class="w-11 h-11 rounded-full border border-gold/50 shadow-md" style="background-color:#D6C2A8;"></span>
-                    <span class="text-[11px] text-cream" data-i18n="cBeige">بيج دافئ</span>
+            <div class="relative text-start space-y-4 max-w-xs mx-auto">
+                <!-- Vertical Line -->
+                <span class="absolute top-2 bottom-2 start-[15px] w-px bg-gold/35"></span>
+
+                <!-- Step 1 -->
+                <div class="relative flex items-start gap-3.5">
+                    <span class="w-8 h-8 rounded-full bg-royal-deep border border-gold/60 flex items-center justify-center text-gold-light shrink-0 z-10">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/>
+                        </svg>
+                    </span>
+                    <div class="pt-0.5">
+                        <p class="text-sm font-bold text-ivory" data-i18n="t1Title">استقبال الضيوف</p>
+                        <p class="text-xs text-muted" data-i18n="t1Desc">التجمع في مسجد ناصر بعد صلاة العصر مباشرة</p>
+                    </div>
                 </div>
-                <div class="flex flex-col items-center gap-1.5">
-                    <span class="w-11 h-11 rounded-full border border-gold/50 shadow-md" style="background-color:#1E2D45;"></span>
-                    <span class="text-[11px] text-cream" data-i18n="cNavy">كحلي</span>
+
+                <!-- Step 2 -->
+                <div class="relative flex items-start gap-3.5">
+                    <span class="w-8 h-8 rounded-full bg-gold text-espresso flex items-center justify-center shrink-0 z-10 shadow-sm">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/>
+                        </svg>
+                    </span>
+                    <div class="pt-0.5">
+                        <p class="text-sm font-bold text-ivory" data-i18n="t2Title">مراسم عقد القران</p>
+                        <p class="text-xs text-muted" data-i18n="t2Desc">إشهار عقد القران والدعاء للعروسين بالخير والبركة</p>
+                    </div>
                 </div>
-                <div class="flex flex-col items-center gap-1.5">
-                    <span class="w-11 h-11 rounded-full border border-gold/50 shadow-md" style="background-color:#556347;"></span>
-                    <span class="text-[11px] text-cream" data-i18n="cOlive">زيتي</span>
-                </div>
-                <div class="flex flex-col items-center gap-1.5">
-                    <span class="w-11 h-11 rounded-full border border-gold/50 shadow-md" style="background-color:#C5A059;"></span>
-                    <span class="text-[11px] text-cream" data-i18n="cGold">ذهبي هادي</span>
+
+                <!-- Step 3 -->
+                <div class="relative flex items-start gap-3.5">
+                    <span class="w-8 h-8 rounded-full bg-royal-deep border border-gold/60 flex items-center justify-center text-gold-light shrink-0 z-10">
+                        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>
+                        </svg>
+                    </span>
+                    <div class="pt-0.5">
+                        <p class="text-sm font-bold text-ivory" data-i18n="t3Title">التهاني والصور التذكارية</p>
+                        <p class="text-xs text-muted" data-i18n="t3Desc">مشاركتكم أجمل اللحظات وتوثيق الذكريات معاً</p>
+                    </div>
                 </div>
             </div>
         </section>
@@ -830,7 +852,7 @@
         import { getFirestore, collection, addDoc, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         // ضع رقم الواتساب الخاص بك هنا بصيغة دولية بدون + أو مسافات
-        const WHATSAPP_NUMBER = "201090508091";
+        const WHATSAPP_NUMBER = "201000000000";
 
         // Full AR / EN Dictionary
         const I18N = {
@@ -843,13 +865,12 @@
                 coverDate: "25 ديسمبر 2026",
                 monogram: "م & م",
                 tapToOpen: "فتح الدعوة",
-                audioHint: "يُفضّل تشغيل الصوت للاستماع إلى «طلة عروس»",
                 bismillah: "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
                 verseRef: "سورة الروم: 21",
                 groomLabel: "العريس",
-                groomName: "مصطفى أحمد عبدالحميد منجد",
+                groomName: "البشمهندس مصطفى أحمد عبدالحميد منجد",
                 brideLabel: "العروسة",
-                brideName: "منة الله حسام نور الدين عبدالجواد",
+                brideName: "البشمهندسة منة الله حسام نور الدين عبدالجواد",
                 familiesLine1: "العريس من عائلة منجد • العروسة من عائلة عبدالجواد",
                 saveTheDate: "احفظ التاريخ",
                 calendarMonth: "ديسمبر 2026",
@@ -884,13 +905,14 @@
                 rsvpYesMsg: "يسعدنا جداً تشريفك! تم حفظ تأكيد حضورك بنجاح.",
                 rsvpNoMsg: "نقدّر اعتذارك وسنفتقد وجودك، وتكفينا دعواتك الصادقة لنا بالخير.",
                 sendWa: "إرسال الرد عبر واتساب",
-                paletteLabel: "أجواء الألوان",
-                paletteTitle: "الألوان المقترحة للمناسبة",
-                paletteDesc: "درجات هادئة وراقية تناسب أجواء عقد القران — يُرجى تجنّب اللون الأبيض لأنه مخصص للعروسة",
-                cBeige: "بيج دافئ",
-                cNavy: "كحلي",
-                cOlive: "زيتي",
-                cGold: "ذهبي هادي",
+                timelineLabel: "فقرات الحفل",
+                timelineTitle: "برنامج اليوم",
+                t1Title: "استقبال الضيوف",
+                t1Desc: "التجمع في مسجد ناصر بعد صلاة العصر مباشرة",
+                t2Title: "مراسم عقد القران",
+                t2Desc: "إشهار عقد القران والدعاء للعروسين بالخير والبركة",
+                t3Title: "التهاني والصور التذكارية",
+                t3Desc: "مشاركتكم أجمل اللحظات وتوثيق الذكريات معاً",
                 wishesLabel: "كلماتكم تهمنا",
                 wishesTitle: "شاركنا دعوة أو تهنئة",
                 wishNamePh: "اسمك الكريم",
@@ -913,13 +935,12 @@
                 coverDate: "December 25, 2026",
                 monogram: "M & M",
                 tapToOpen: "Open Invitation",
-                audioHint: "Sound recommended for “Talla Arous”",
                 bismillah: "In the Name of Allah, the Most Gracious, the Most Merciful",
                 verseRef: "Surah Ar-Rum: 21",
                 groomLabel: "The Groom",
-                groomName: "Moustafa Ahmed Abdelhamid Monged",
+                groomName: "Eng. Moustafa Ahmed Abdelhamid Monged",
                 brideLabel: "The Bride",
-                brideName: "Menna Allah Hossam Nour El-Din Abdelgawad",
+                brideName: "Eng. Menna Allah Hossam Nour El-Din Abdelgawad",
                 familiesLine1: "Groom from Monged Family • Bride from Abdelgawad Family",
                 saveTheDate: "Save The Date",
                 calendarMonth: "December 2026",
@@ -954,13 +975,14 @@
                 rsvpYesMsg: "We are delighted to have you! Your RSVP has been saved.",
                 rsvpNoMsg: "We will miss you! Thank you for keeping us in your prayers.",
                 sendWa: "Send reply on WhatsApp",
-                paletteLabel: "Color Palette",
-                paletteTitle: "Suggested Attire Tones",
-                paletteDesc: "Elegant tones for our celebration — kindly avoid wearing white as it is reserved for the bride",
-                cBeige: "Warm Beige",
-                cNavy: "Navy Blue",
-                cOlive: "Olive Green",
-                cGold: "Muted Gold",
+                timelineLabel: "Schedule",
+                timelineTitle: "Event Timeline",
+                t1Title: "Guest Welcome",
+                t1Desc: "Gathering at Nasser Mosque right after Asr prayer",
+                t2Title: "Katb Ketab Ceremony",
+                t2Desc: "The marriage contract ceremony and prayers for the couple",
+                t3Title: "Congratulations & Photos",
+                t3Desc: "Sharing joy and capturing unforgettable memories together",
                 wishesLabel: "Wishes Wall",
                 wishesTitle: "Leave a Prayer or Wish",
                 wishNamePh: "Your name",
@@ -993,8 +1015,26 @@
 
         let currentLang = "ar";
         let selectedRsvpChoice = "";
-        let savedWishes = [];
-        let savedRsvps = [];
+        const STORAGE_RSVPS_KEY = "mostafa_menna_rsvps_v1";
+        const STORAGE_WISHES_KEY = "mostafa_menna_wishes_v1";
+
+        function loadLocal(key) {
+            try {
+                const raw = localStorage.getItem(key);
+                const parsed = raw ? JSON.parse(raw) : [];
+                return Array.isArray(parsed) ? parsed : [];
+            } catch (_) {
+                return [];
+            }
+        }
+        function saveLocal(key, data) {
+            try {
+                localStorage.setItem(key, JSON.stringify(data));
+            } catch (_) {}
+        }
+
+        let savedWishes = loadLocal(STORAGE_WISHES_KEY);
+        let savedRsvps = loadLocal(STORAGE_RSVPS_KEY);
 
         // Firebase Initialization (Strict Artifact Paths + Auth Before Queries)
         const appId = typeof __app_id !== "undefined" ? __app_id : "katb-ketab-mostafa-menna";
@@ -1081,8 +1121,8 @@
                 if (day === 25) {
                     html += `
                         <div class="relative flex items-center justify-center h-9 font-bold text-espresso">
-                            <svg class="absolute w-10 h-10 text-gold-light pointer-events-none" viewBox="0 0 36 36">
-                                <path class="heart-draw" fill="#C5A059" fill-opacity="0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
+                            <svg class="absolute w-10 h-10 text-gold pointer-events-none" viewBox="0 0 36 36">
+                                <path class="heart-draw" fill="#6A2931" fill-opacity="0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
                                       d="M18 31.2C18 31.2 4.5 22.8 4.5 13.4C4.5 8.8 8.1 5.4 12.2 5.4C14.7 5.4 16.9 6.7 18 8.7C19.1 6.7 21.3 5.4 23.8 5.4C27.9 5.4 31.5 8.8 31.5 13.4C31.5 22.8 18 31.2 18 31.2Z"/>
                             </svg>
                             <span class="relative z-10 text-xs sm:text-sm text-ivory">${day}</span>
@@ -1206,7 +1246,6 @@
                 await audioEl.play();
                 setAudioUI(true);
             } catch (_) {
-                // Browser blocked autoplay until first user gesture; keep UI paused
                 setAudioUI(false);
             }
         }
@@ -1369,6 +1408,7 @@
                     await addDoc(rsvpsColRef, entry);
                 } else {
                     savedRsvps.unshift({ id: String(Date.now()), ...entry });
+                    saveLocal(STORAGE_RSVPS_KEY, savedRsvps);
                     renderRsvpSummary();
                 }
 
@@ -1432,6 +1472,7 @@
                     await addDoc(wishesColRef, wishDoc);
                 } else {
                     savedWishes.unshift({ id: String(Date.now()), ...wishDoc });
+                    saveLocal(STORAGE_WISHES_KEY, savedWishes);
                     renderWishes();
                 }
                 document.getElementById("wish-name").value = "";
